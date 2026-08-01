@@ -2,7 +2,7 @@
 
 ## Startup Starter Guide (Malaysia)
 
-If you want to start a business (laundry, restaurant, tech startup, or others) but feel unsure where to begin, use this simple path:
+If you want to start a business (laundry, restaurant, tech startup, or other businesses) but feel unsure where to begin, use this simple path:
 
 1. **Start with the problem**
    - What customer problem are you solving?
