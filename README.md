@@ -23,7 +23,7 @@ If you want to start a business (laundry, restaurant, tech startup, or other bus
    - Register your business with **SSM (Suruhanjaya Syarikat Malaysia)**.
    - Open a business bank account and separate personal/business finances.
    - Check required permits (local council, food handling, signage, etc. for physical stores).
-   - Understand tax obligations (LHDN, SST where applicable).
+   - Understand tax obligations (LHDN — Lembaga Hasil Dalam Negeri Malaysia; SST — Sales and Service Tax, where applicable).
 
 5. **Find co-founders or partners carefully**
    - Choose people with complementary skills, not identical skills.
